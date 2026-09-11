@@ -4,7 +4,7 @@
 
 [遊ぶ](https://zabaglione.github.io/jr800-web-emulator/?program=relay-quest) · [ビルド可能なソース](https://github.com/zabaglione/jr800-web-emulator/tree/main/games/relay-quest)
 
-![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/relay-quest/title.png)
+![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/relay-quest/title.png)
 
 鍵と回復薬を集め、2基のリレーを回収して遺跡の出口を目指す全12面の探索ゲームです。
 
@@ -16,21 +16,21 @@
 
 HPは9から始まり、0になると失敗します。鍵を拾うとKEYSが増え、鍵穴のある扉を通ると1本消費します。瓶を拾うとTONICが増えます。RETURNのメニューでUSE TONICを選ぶと1本を使いHPを3回復します（上限9）。満タンまたは薬がない場合は消費しません。敵に隣接して薬を使うと回復後に反撃を受けます。
 
-三角印のあるリレーを2基回収してLEFTを0にし、横線3本の階段へ進むとクリアです。リレーは100点、敵を倒すと25点、クリア時は残りHP×10点です。得点は画面上部の4桁、面番号は右上に表示します。
+三角印のあるリレーを2基回収してRELAYを0にし、横線3本の階段へ進むとクリアです。リレーは100点、敵を倒すと25点、クリア時は残りHP×10点です。得点は上部のSCO、面番号は左上に表示します。
 
 RETURNで停止メニューを開き、RESETまたはRETRYでその面をやり直せます。失敗画面ではSPACEで再挑戦します。全12面は開始時のSTAGE画面で選択できます。
 
 ## ゲーム画面
 
-![扉と資源の位置を読み、遺跡の順路を考える](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/relay-quest/gameplay-1.png)
+![扉と資源の位置を読み、遺跡の順路を考える](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/relay-quest/gameplay-1.png)
 
 扉と資源の位置を読み、遺跡の順路を考える。
 
-![守衛へ向かって攻撃し、通路を確保する](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/relay-quest/gameplay-2.png)
+![守衛へ向かって攻撃し、通路を確保する](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/relay-quest/gameplay-2.png)
 
 守衛へ向かって攻撃し、通路を確保する。
 
-![2基を回収し、残り体力を保って出口へ向かう](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/relay-quest/gameplay-3.png)
+![2基を回収し、残り体力を保って出口へ向かう](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/relay-quest/gameplay-3.png)
 
 2基を回収し、残り体力を保って出口へ向かう。
 

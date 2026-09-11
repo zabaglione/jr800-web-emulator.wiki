@@ -4,7 +4,7 @@
 
 [遊ぶ](https://zabaglione.github.io/jr800-web-emulator/?program=orbit-guard) · [ビルド可能なソース](https://github.com/zabaglione/jr800-web-emulator/tree/main/games/orbit-guard)
 
-![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/orbit-guard/title.png)
+![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/orbit-guard/title.png)
 
 中央の砲台を8方向へ回し、軌道から近づく敵を迎撃する全12ウェーブの防衛シューティングです。
 
@@ -14,23 +14,23 @@
 
 射撃は同じ方向にいる最も近い敵へ当たります。黒い敵は1発、枠のある敵は2発で撃破でき、1回の命中につき10点です。敵のいない方向へ撃っても得点は入りません。SPACEを押し続けても連射にはならず、発射には短い待ち時間があります。
 
-敵は外側の軌道から現れ、一定間隔で中央へ近づきます。内側の軌道を越えるとCOREが1減り、CORE5をすべて失うと失敗です。LEFTは未到着の敵を含む残数で、撃破か侵入で減ります。すべての敵を処理した時点でCOREが残っていればクリアします。9ウェーブ目以降は、敵が近づくたびに時計回りへ1方向ずれます。
+敵は外側の軌道から現れ、一定間隔で中央へ近づきます。内側の軌道を越えるとCOREが1減り、CORE5をすべて失うと失敗です。FOESは未到着の敵を含む残数で、撃破か侵入で減ります。すべての敵を処理した時点でCOREが残っていればクリアします。9ウェーブ目以降は、敵が近づくたびに時計回りへ1方向ずれます。
 
-RETURNのメニューからPULSEを選ぶと、画面にいる敵を一度に撃破します。ウェーブごとに1回だけ使え、未到着の敵には当たりません。装甲の残りにも応じて得点が入ります。右下のSが得点です。
+RETURNのメニューからPULSEを選ぶと、画面にいる敵を一度に撃破します。ウェーブごとに1回だけ使え、未到着の敵には当たりません。装甲の残りにも応じて得点が入ります。右側のSCOREが得点です。
 
 RETURNでメニューを開いている間は停止します。RESETとRETRYはCORE・PULSE・得点を含めて、そのウェーブの最初からやり直します。12ウェーブは開始時のSTAGE画面で選べます。
 
 ## ゲーム画面
 
-![中央の砲台と3重の接近軌道](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/orbit-guard/gameplay-1.png)
+![中央の砲台と3重の接近軌道](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/orbit-guard/gameplay-1.png)
 
 中央の砲台と3重の接近軌道。
 
-![複数方向から迫る装甲付きの敵](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/orbit-guard/gameplay-2.png)
+![複数方向から迫る装甲付きの敵](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/orbit-guard/gameplay-2.png)
 
 複数方向から迫る装甲付きの敵。
 
-![角度を変えながら接近する後半ウェーブ](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/orbit-guard/gameplay-3.png)
+![角度を変えながら接近する後半ウェーブ](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/orbit-guard/gameplay-3.png)
 
 角度を変えながら接近する後半ウェーブ。
 

@@ -4,7 +4,7 @@
 
 [遊ぶ](https://zabaglione.github.io/jr800-web-emulator/?program=micro-rogue) · [ビルド可能なソース](https://github.com/zabaglione/jr800-web-emulator/tree/main/games/micro-rogue)
 
-![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/micro-rogue/title.png)
+![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/micro-rogue/title.png)
 
 地形と配置が変わる5階のダンジョンを、装備と回復薬を集めて踏破する小さなローグライクです。
 
@@ -18,21 +18,21 @@
 
 各階の菱形のレリックを回収し、FOESを0にすると階段の×印が横線に変わります。そこへ進むと次の階です。5階目には強敵が登場します。HPと装備・薬を引き継ぎ、JR-800側の乱数で12種類の地形から各階を選びます。同じ地形が続くこともあります。
 
-敵は20点、レリック100点、四角いコインは10点、最終クリア時にHP×5点が加算されます。右上は現在の階、上部中央は得点です。難易度1〜3の最大HPは24・20・16で、難易度2・3は通常の敵のHPも1増えます。
+敵は20点、レリック100点、四角いコインは10点、最終クリア時にHP×5点が加算されます。上部のFLOは現在の階、SCOは得点です。左側のHPゲージは現在の最大HPに対する残量です。難易度1〜3の最大HPは24・20・16で、難易度2・3は通常の敵のHPも1増えます。
 
 RETURNで停止メニューを開きます。WAITで1手待機し、RESETとRETRYは装備も含めて1階からやり直します。失敗画面ではSPACEで再挑戦します。開始時のDIFFICULTY画面で難易度を選べます。
 
 ## ゲーム画面
 
-![装備と薬を拾い、追跡する敵に備える](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/micro-rogue/gameplay-1.png)
+![装備と薬を拾い、追跡する敵に備える](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/micro-rogue/gameplay-1.png)
 
 装備と薬を拾い、追跡する敵に備える。
 
-![3階で強化した装備を使って戦う](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/micro-rogue/gameplay-2.png)
+![3階で強化した装備を使って戦う](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/micro-rogue/gameplay-2.png)
 
 3階で強化した装備を使って戦う。
 
-![最終階で残った強敵と向き合う](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/micro-rogue/gameplay-3.png)
+![最終階で残った強敵と向き合う](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/micro-rogue/gameplay-3.png)
 
 最終階で残った強敵と向き合う。
 

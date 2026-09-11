@@ -4,7 +4,7 @@
 
 [遊ぶ](https://zabaglione.github.io/jr800-web-emulator/?program=bomb-vault) · [ビルド可能なソース](https://github.com/zabaglione/jr800-web-emulator/tree/main/games/bomb-vault)
 
-![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/bomb-vault/title.png)
+![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/bomb-vault/title.png)
 
 時限爆弾で壁を壊し、3個の鍵を集めて出口を目指す全12面のアクションです。
 
@@ -14,21 +14,21 @@
 
 FUSEが0になると、上下左右へ最大3マスの爆風が広がります。石壁で止まり、木箱は最初の1個を壊して止まります。Kの箱からは鍵が現れます。爆風が消えてから鍵を拾い、KEYSを0にして右下の出口へ入りましょう。爆弾と爆風が残っている間は次の爆弾を置けません。
 
-2体の敵は通路を左右に巡回し、壁・箱・爆弾で引き返します。敵は爆風で倒せますが、全滅させなくてもクリアできます。敵や爆風に触れるとLIFEを1失い、左上へ戻ります。壊した箱・集めた鍵・倒した敵はそのままです。LIFE3を使い切ると失敗します。
+2体の敵は通路を左右に巡回し、壁・箱・爆弾で引き返します。敵は爆風で倒せますが、全滅させなくてもクリアできます。敵や爆風に触れるとLIVESを1失い、左上へ戻ります。壊した箱・集めた鍵・倒した敵はそのままです。LIVES3を使い切ると失敗します。
 
-右下のSが得点で、箱30点、鍵50点、敵100点、脱出200点です。得点は面ごとに集計します。RETURNでメニューを開くと敵と導火線が止まります。PAUSEはメニューを閉じた後も停止を保ち、移動またはSPACEで再開します。RESETとRETRYはその面の箱・鍵・敵も最初に戻します。12面は開始時のSTAGE画面で選べます。
+右側のSCOREが得点で、箱30点、鍵50点、敵100点、脱出200点です。得点は面ごとに集計します。RETURNでメニューを開くと敵と導火線が止まります。PAUSEはメニューを閉じた後も停止を保ち、移動またはSPACEで再開します。RESETとRETRYはその面の箱・鍵・敵も最初に戻します。12面は開始時のSTAGE画面で選べます。
 
 ## ゲーム画面
 
-![鍵入りの箱と巡回する敵を確認](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/bomb-vault/gameplay-1.png)
+![鍵入りの箱と巡回する敵を確認](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/bomb-vault/gameplay-1.png)
 
 鍵入りの箱と巡回する敵を確認。
 
-![壁に隠れて爆風を避ける](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/bomb-vault/gameplay-2.png)
+![壁に隠れて爆風を避ける](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/bomb-vault/gameplay-2.png)
 
 壁に隠れて爆風を避ける。
 
-![鍵を集めて出口へ向かう](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/bomb-vault/gameplay-3.png)
+![鍵を集めて出口へ向かう](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/bomb-vault/gameplay-3.png)
 
 鍵を集めて出口へ向かう。
 

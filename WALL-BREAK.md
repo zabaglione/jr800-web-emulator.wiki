@@ -4,7 +4,7 @@
 
 [遊ぶ](https://zabaglione.github.io/jr800-web-emulator/?program=wall-break) · [ビルド可能なソース](https://github.com/zabaglione/jr800-web-emulator/tree/main/games/wall-break)
 
-![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/wall-break/title.png)
+![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/wall-break/title.png)
 
 パドルでボールを打ち返し、12種類のブロック配置を壊すアクションゲームです。
 
@@ -12,21 +12,21 @@
 
 左右キーでパドルを動かし、SPACEでボールを発射します。ボールを下へ落とさず、すべてのブロックを壊すとクリアです。パドルの端に近い位置へ当てると横へ大きく、中央寄りでは縦に近い角度で反射します。左右それぞれ2種類、計4種類の角度を打ち分けられます。
 
-横線が入ったブロックは2回当てると壊れます。接触ごとに10点が入り、SCOREに表示されます。LEFTは残りのブロック数です。LIFEは残りのボール数で、各面3個から始まります。落とした後は再びSPACEで発射してください。3個とも失うと失敗します。
+横線が入ったブロックは2回当てると壊れます。接触ごとに10点が入り、SCOREに表示されます。BRICKSは残りのブロック数です。LIVESは残りのボール数で、各面3個から始まります。落とした後は再びSPACEで発射してください。3個とも失うと失敗します。
 
 RETURNでメニューを開くとボールとパドルが止まります。RELAUNCHはボールを1個消費して発射位置へ戻します。RESETやRETRYでは、選んだ面を3個のボールで最初から遊び直します。得点は面ごとに集計します。12面は開始時のSTAGE画面で自由に選べます。
 
 ## ゲーム画面
 
-![最初の配置と発射位置](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/wall-break/gameplay-1.png)
+![最初の配置と発射位置](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/wall-break/gameplay-1.png)
 
 最初の配置と発射位置。
 
-![複数回当てるブロックを含む盤面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/wall-break/gameplay-2.png)
+![複数回当てるブロックを含む盤面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/wall-break/gameplay-2.png)
 
 複数回当てるブロックを含む盤面。
 
-![最後に残ったブロックを狙う](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/wall-break/gameplay-3.png)
+![最後に残ったブロックを狙う](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/wall-break/gameplay-3.png)
 
 最後に残ったブロックを狙う。
 

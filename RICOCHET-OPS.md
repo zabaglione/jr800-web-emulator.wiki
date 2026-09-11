@@ -4,7 +4,7 @@
 
 [遊ぶ](https://zabaglione.github.io/jr800-web-emulator/?program=ricochet-ops) · [ビルド可能なソース](https://github.com/zabaglione/jr800-web-emulator/tree/main/games/ricochet-ops)
 
-![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/ricochet-ops/title.png)
+![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/ricochet-ops/title.png)
 
 発射位置と8方向の角度を選び、反射する弾で3個の標的を狙う全20面の射撃パズルです。
 
@@ -14,21 +14,21 @@
 
 弾は斜めの鏡で反射し、四角い標的へ当たると100点が入ります。標的を壊した後も弾は進むため、1発で複数の標的を壊せます。石壁、画面外、自分の砲台へ達すると弾は止まります。同じ場所と方向を繰り返す循環でも停止します。点線は直前の弾が通った跡です。
 
-AMMOは3発で、LEFTを0にすればクリアします。3発を使い切っても標的が残れば失敗です。1〜5面には1発、6〜15面には2発、16〜20面には3発の解法があります。弾が飛んでいる間は移動と再発射ができません。
+AMMOは3発で、FOESを0にすればクリアします。3発を使い切っても標的が残れば失敗です。1〜5面には1発、6〜15面には2発、16〜20面には3発の解法があります。弾が飛んでいる間は移動と再発射ができません。
 
 RETURNでメニューを開くと弾が止まります。UNDO SHOTは直前の発射を1回だけ取り消し、標的・得点・残弾・発射位置・角度を戻します。飛行中にも使えます。軌跡は消去されます。RESETとRETRYはその面を最初からやり直します。失敗画面ではSPACEで再挑戦してください。20面は開始時のSTAGE画面で選べます。
 
 ## ゲーム画面
 
-![鏡の向きと標的の配置を読む](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/ricochet-ops/gameplay-1.png)
+![鏡の向きと標的の配置を読む](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/ricochet-ops/gameplay-1.png)
 
 鏡の向きと標的の配置を読む。
 
-![鏡で曲がる弾と通過した軌跡](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/ricochet-ops/gameplay-2.png)
+![鏡で曲がる弾と通過した軌跡](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/ricochet-ops/gameplay-2.png)
 
 鏡で曲がる弾と通過した軌跡。
 
-![残りの標的を狙う終盤の射線](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/ricochet-ops/gameplay-3.png)
+![残りの標的を狙う終盤の射線](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/ricochet-ops/gameplay-3.png)
 
 残りの標的を狙う終盤の射線。
 

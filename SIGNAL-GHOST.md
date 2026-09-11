@@ -4,7 +4,7 @@
 
 [遊ぶ](https://zabaglione.github.io/jr800-web-emulator/?program=signal-ghost) · [ビルド可能なソース](https://github.com/zabaglione/jr800-web-emulator/tree/main/games/signal-ghost)
 
-![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/signal-ghost/title.png)
+![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/signal-ghost/title.png)
 
 90度ずつ回転する監視カメラを避け、2系統の端末を停止して脱出する全20面の潜入パズルです。
 
@@ -16,21 +16,21 @@
 
 端末Aは2台、Bは1台のカメラを停止します。SPACEで停止を実行した手では、その系統の視線が消えた後で判定します。停止した機器は斜線入りの四角に変わります。停止済みカメラも障害物として残ります。LINKSを0にすると出口の×印が横線に変わり、そこへ進めばクリアです。
 
-見つかると失敗します。SPACEでその面を再挑戦できます。端末停止は各100点で、クリア時に100からSTEPSを引いた値（最低0）が加算されます。得点は上部中央、面番号は右上です。
+見つかると失敗します。SPACEでその面を再挑戦できます。端末停止は各100点で、クリア時に100からSTEPSを引いた値（最低0）が加算されます。左側のSCOREは得点、右上の数字は面番号です。
 
 RETURNで停止メニューを開きます。WAITは端末を操作せずに1手待機します。RESETとRETRYはその面をやり直します。何も押していない間やメニュー中はカメラが回りません。全20面は開始時のSTAGE画面で選べます。
 
 ## ゲーム画面
 
-![カメラの向きと監視範囲を読む](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/signal-ghost/gameplay-1.png)
+![カメラの向きと監視範囲を読む](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/signal-ghost/gameplay-1.png)
 
 カメラの向きと監視範囲を読む。
 
-![回転のタイミングを見て端末へ潜入する](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/signal-ghost/gameplay-2.png)
+![回転のタイミングを見て端末へ潜入する](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/signal-ghost/gameplay-2.png)
 
 回転のタイミングを見て端末へ潜入する。
 
-![片方の系統を止め、残る端末と出口へ進む](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/signal-ghost/gameplay-3.png)
+![片方の系統を止め、残る端末と出口へ進む](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/signal-ghost/gameplay-3.png)
 
 片方の系統を止め、残る端末と出口へ進む。
 

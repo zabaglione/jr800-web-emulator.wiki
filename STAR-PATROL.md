@@ -4,7 +4,7 @@
 
 [遊ぶ](https://zabaglione.github.io/jr800-web-emulator/?program=star-patrol) · [ビルド可能なソース](https://github.com/zabaglione/jr800-web-emulator/tree/main/games/star-patrol)
 
-![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/star-patrol/title.png)
+![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/star-patrol/title.png)
 
 移動する敵編隊と敵弾を避けながら撃つ、全12ステージの固定画面シューティングです。
 
@@ -16,21 +16,21 @@
 
 自機の上にある3か所の防壁は、それぞれ左右2マスでできています。各マスは自分や敵の弾を2発受けると壊れます。防壁の隙間から撃つか、自分で穴を開けて射線を作ってください。防壁と弾はステージが変わると元に戻ります。
 
-敵弾に触れるとLIFEを1失い、中央からSPACEで再開します。倒した敵・得点・防壁の損傷は引き継ぎます。LIFE3を使い切るか、敵編隊が最下段まで侵入すると失敗です。敵は残っている編隊から射手を選んで撃ちます。
+敵弾に触れるとLIVESを1失い、中央からSPACEで再開します。倒した敵・得点・防壁の損傷は引き継ぎます。LIVES3を使い切るか、敵編隊が最下段まで侵入すると失敗です。敵は残っている編隊から射手を選んで撃ちます。
 
 RETURNでメニューを開くと停止します。PAUSEはメニューを閉じた後も停止を保ち、SPACEで再開します。RESETとRETRYは敵と防壁を含めて、そのステージの最初からやり直します。12ステージは開始時のSTAGE画面で選べます。
 
 ## ゲーム画面
 
-![防壁の隙間から編隊を狙う](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/star-patrol/gameplay-1.png)
+![防壁の隙間から編隊を狙う](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/star-patrol/gameplay-1.png)
 
 防壁の隙間から編隊を狙う。
 
-![装甲を持つ敵と敵弾をかわす](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/star-patrol/gameplay-2.png)
+![装甲を持つ敵と敵弾をかわす](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/star-patrol/gameplay-2.png)
 
 装甲を持つ敵と敵弾をかわす。
 
-![残った敵を追い込む終盤](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/star-patrol/gameplay-3.png)
+![残った敵を追い込む終盤](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/star-patrol/gameplay-3.png)
 
 残った敵を追い込む終盤。
 

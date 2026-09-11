@@ -4,27 +4,27 @@
 
 [遊ぶ](https://zabaglione.github.io/jr800-web-emulator/?program=lamp-grid) · [ビルド可能なソース](https://github.com/zabaglione/jr800-web-emulator/tree/main/games/lamp-grid)
 
-![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/lamp-grid/title.png)
+![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/lamp-grid/title.png)
 
 十字に反転する5×5のランプを、すべて消す全20面の論理パズルです。
 
 ## 遊び方
 
-方向キーで反転するマスを選び、SPACEでそのマスと上下左右のランプを反転します。黒い内部が点灯、点だけの内部が消灯です。選択中のマスは白黒が反転します。LEFTは点灯数、MOVESは操作回数（最大255）です。
+方向キーで反転するマスを選び、SPACEでそのマスと上下左右のランプを反転します。黒い内部が点灯、点だけの内部が消灯です。選択中のマスは白黒が反転します。ONは点灯数、FLIPSは操作回数（最大255）です。
 
 RETURNのメニューからUNDOで直前の反転を1回取り消せます。RESETまたはRETRYで同じ面を最初からやり直します。全20面はどれも解ける配置で、面選択から好きな問題を選べます。
 
 ## ゲーム画面
 
-![最初のランプ配置と反転カーソル](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/lamp-grid/gameplay-1.png)
+![最初のランプ配置と反転カーソル](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/lamp-grid/gameplay-1.png)
 
 最初のランプ配置と反転カーソル。
 
-![第8面で周囲の点灯を整理する場面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/lamp-grid/gameplay-2.png)
+![第8面で周囲の点灯を整理する場面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/lamp-grid/gameplay-2.png)
 
 第8面で周囲の点灯を整理する場面。
 
-![第17面のランプ配置](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/lamp-grid/gameplay-3.png)
+![第17面のランプ配置](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/lamp-grid/gameplay-3.png)
 
 第17面のランプ配置。
 

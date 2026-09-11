@@ -4,7 +4,7 @@
 
 [遊ぶ](https://zabaglione.github.io/jr800-web-emulator/?program=echo-cavern) · [ビルド可能なソース](https://github.com/zabaglione/jr800-web-emulator/tree/main/games/echo-cavern)
 
-![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/echo-cavern/title.png)
+![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/echo-cavern/title.png)
 
 音波で見えない洞窟を調べ、酸素を管理して結晶3個を持ち帰る全12面の探索ゲームです。
 
@@ -16,21 +16,21 @@
 
 AIRは1〜4面が64、5〜8面が60、9〜12面が56で始まります。酸素ボンベを拾うと24回復し、上限は99です。消費後のAIRが0になると、ボンベや出口のマスでも失敗します。ボンベは一度拾うと消えるため、往復して回復を繰り返すことはできません。
 
-菱形の結晶を3個集めてLEFTを0にし、矢印の出口へ進むとクリアします。結晶は各100点、クリア時は残りAIR×5点です。得点は画面上部、面番号は右上、MAPは調査済みのマス数を表します。
+菱形の結晶を3個集めてGEMSを0にし、矢印の出口へ進むとクリアします。結晶は各100点、クリア時は残りAIR×5点です。SCOREは得点、右上の数字は面番号、MAPPEDは調査済みのマス数を表します。
 
 RETURNでメニューを開きます。SONARはSPACEと同じ音波操作、RESETとRETRYはその面のやり直しです。失敗画面ではSPACEで再挑戦します。全12面は開始時のSTAGE画面で選べます。
 
 ## ゲーム画面
 
-![入口から音波で調べた範囲と未調査の洞窟](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/echo-cavern/gameplay-1.png)
+![入口から音波で調べた範囲と未調査の洞窟](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/echo-cavern/gameplay-1.png)
 
 入口から音波で調べた範囲と未調査の洞窟。
 
-![通路に沿って広がる調査記録](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/echo-cavern/gameplay-2.png)
+![通路に沿って広がる調査記録](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/echo-cavern/gameplay-2.png)
 
 通路に沿って広がる調査記録。
 
-![結晶を集め、酸素を残して出口を探す](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/echo-cavern/gameplay-3.png)
+![結晶を集め、酸素を残して出口を探す](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/echo-cavern/gameplay-3.png)
 
 結晶を集め、酸素を残して出口を探す。
 

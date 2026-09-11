@@ -4,7 +4,7 @@
 
 [遊ぶ](https://zabaglione.github.io/jr800-web-emulator/?program=gravity-run) · [ビルド可能なソース](https://github.com/zabaglione/jr800-web-emulator/tree/main/games/gravity-run)
 
-![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/gravity-run/title.png)
+![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/gravity-run/title.png)
 
 重力を反転して床と天井の障害物をかわす、全12コースの自動走行アクションです。
 
@@ -12,25 +12,25 @@
 
 SPACEで走り始めます。走行中にSPACEを押すと重力が反転し、車体が床または天井へ引かれます。1回の進行ごとに縦へ1マス移動するため、反対側へ渡るには4回の進行が必要です。障害物が近づく前に切り替えてください。
 
-上またはW・テンキー8で天井方向、下またはS・テンキー2で床方向を直接指定することもできます。車体の白い印と画面上のGRAV UP／GRAV DOWNが現在の向きです。左右の移動は自動です。SPACEを押し続けても反転は1回だけで、次の反転には一度キーを離す必要があります。
+上またはW・テンキー8で天井方向、下またはS・テンキー2で床方向を直接指定することもできます。車体の白い印と画面上のGRAVITY UP／GRAVITY DOWNが現在の向きです。左右の移動は自動です。SPACEを押し続けても反転は1回だけで、次の反転には一度キーを離す必要があります。
 
-三角の障害物へ触れるとLIFEを1失います。DISTが32未満なら開始地点、32以降なら中間地点へ戻り、SPACEで再開します。LIFE3を使い切ると失敗です。DISTが64になるとクリアします。
+三角の障害物へ触れるとLIVESを1失います。DISTが32未満なら開始地点、32以降なら中間地点へ戻り、SPACEで再開します。LIVES3を使い切ると失敗です。DISTが64になるとクリアします。
 
-星は1個10点で、クリアすると100点が加わります。星をすべて取る必要はありません。一度取った星は落下後も取得済みのままで、二重に得点できません。右下のSが得点です。後半のコースほど進行間隔が短く、障害物の高さも増えます。
+星は1個10点で、クリアすると100点が加わります。星をすべて取る必要はありません。一度取った星は落下後も取得済みのままで、二重に得点できません。左側のSCOREが得点です。後半のコースほど進行間隔が短く、障害物の高さも増えます。
 
 RETURNでメニューを開くと停止します。PAUSEはメニューを閉じた後も停止を保ち、SPACEで再開します。RESETとRETRYは星と得点も含めて、そのコースの最初からやり直します。12コースは開始時のSTAGE画面で選べます。
 
 ## ゲーム画面
 
-![障害物と星が近づく開始地点](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/gravity-run/gameplay-1.png)
+![障害物と星が近づく開始地点](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/gravity-run/gameplay-1.png)
 
 障害物と星が近づく開始地点。
 
-![重力を切り替えて通路を横断](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/gravity-run/gameplay-2.png)
+![重力を切り替えて通路を横断](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/gravity-run/gameplay-2.png)
 
 重力を切り替えて通路を横断。
 
-![後半の障害物の間を通り抜ける](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/gravity-run/gameplay-3.png)
+![後半の障害物の間を通り抜ける](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/gravity-run/gameplay-3.png)
 
 後半の障害物の間を通り抜ける。
 

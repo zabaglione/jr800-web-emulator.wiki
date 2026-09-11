@@ -4,7 +4,7 @@
 
 [遊ぶ](https://zabaglione.github.io/jr800-web-emulator/?program=penalty-arc) · [ビルド可能なソース](https://github.com/zabaglione/jr800-web-emulator/tree/main/games/penalty-arc)
 
-![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/penalty-arc/title.png)
+![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/penalty-arc/title.png)
 
 コース・高さ・強さと、動くキーパーの位置を見て蹴るタイミングを選ぶPKゲームです。10本のシュートで規定のゴール数を目指します。
 
@@ -14,23 +14,23 @@ READYでは左／右（4／6、A／D）で5つのコースを選び、上（8、
 
 LOWの有効なPOWERは4〜7、HIGHは5〜6です。この範囲を外すとWIDEになります。HIGHは狙える強さの幅が狭い代わりに、キーパーが届く横幅も狭くなります。キーパーから遠い側を狙い、数値が適正な範囲に入るタイミングを待ってください。
 
-蹴った球はFLYと表示されている間にゴールへ進みます。キーパーは最初の少しの間は左右移動を続け、その後、蹴られたコースへ飛び込みます。到達したときにGOAL・SAVE・WIDEを表示します。結果を見てSPACEを押すと次のシュートのREADYへ戻ります。
+蹴った球はIN FLIGHTと表示されている間にゴールへ進みます。キーパーは最初の少しの間は左右移動を続け、その後、蹴られたコースへ飛び込みます。到達したときにGOAL・SAVE・WIDEを表示します。結果を見てSPACEを押すと次のシュートのREADYへ戻ります。
 
-SHOTは現在のシュート／10、GOALは決まった本数／必要本数です。難易度1は6本、2は7本、3は8本以上でクリアします。難易度を上げるとキーパーの左右移動と飛び込みが速くなります。10本を終えた時点で判定します。
+SHOTは現在のシュート番号、GOALSは決まった本数、上部のNEEは必要本数です。難易度1は6本、2は7本、3は8本以上でクリアします。難易度を上げるとキーパーの左右移動と飛び込みが速くなります。10本を終えた時点で判定します。
 
 RETURNのメニューではPOWER・キーパー・球が止まります。CANCELはPOWERを溜めている状態だけを取り消し、シュートを消費せずREADYへ戻します。飛行中と結果表示中は取り消せません。RESETまたはRETRYで10本の挑戦を最初からやり直します。失敗画面のSPACEで再挑戦、クリア後のSPACEで次の難易度へ進みます。
 
 ## ゲーム画面
 
-![5つのコースと高低を選び、SPACEで強さの計測を始める](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/penalty-arc/gameplay-1.png)
+![5つのコースと高低を選び、SPACEで強さの計測を始める](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/penalty-arc/gameplay-1.png)
 
 5つのコースと高低を選び、SPACEで強さの計測を始める。
 
-![キーパーの位置とPOWERを見て蹴る瞬間を選ぶ](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/penalty-arc/gameplay-2.png)
+![キーパーの位置とPOWERを見て蹴る瞬間を選ぶ](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/penalty-arc/gameplay-2.png)
 
 キーパーの位置とPOWERを見て蹴る瞬間を選ぶ。
 
-![飛び込むキーパーをかわしてゴールを狙う](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/penalty-arc/gameplay-3.png)
+![飛び込むキーパーをかわしてゴールを狙う](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/penalty-arc/gameplay-3.png)
 
 飛び込むキーパーをかわしてゴールを狙う。
 

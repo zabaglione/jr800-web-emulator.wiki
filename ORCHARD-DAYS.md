@@ -4,7 +4,7 @@
 
 [遊ぶ](https://zabaglione.github.io/jr800-web-emulator/?program=orchard-days) · [ビルド可能なソース](https://github.com/zabaglione/jr800-web-emulator/tree/main/games/orchard-days)
 
-![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/orchard-days/title.png)
+![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/orchard-days/title.png)
 
 1日3回の作業で豆とベリーを育て、期限までの所持金目標を目指す全12課題の農園ゲームです。
 
@@ -18,21 +18,21 @@
 
 成長途中の作物が2夜続けて乾燥すると枯れます。右上の小さな×は1夜乾燥した警告です。水やりか雨で乾燥の回数が戻ります。すでに水やり済みの区画、作業回数0、種代不足では作業回数も所持金も減りません。
 
-RETURNのNEXT DAYでその日の作業を終え、夜の成長を処理して翌日のACTを3に戻します。画面上部は現在の日／最終日と天候、右上は課題番号です。GOAL以上の所持金になる収穫でクリアします。最終日にNEXT DAYを選ぶと、目標未達の場合は失敗です。使わなかった作業回数は繰り越せません。
+RETURNのNEXT DAYでその日の作業を終え、夜の成長を処理して翌日のACTを3に戻します。右側のDAYは現在の日、LIMITは最終日です。上部のSKYが天候、右上の数字が課題番号です。GOAL以上の所持金になる収穫でクリアします。最終日にNEXT DAYを選ぶと、目標未達の場合は失敗です。使わなかった作業回数は繰り越せません。
 
 課題1〜12の「最終日／目標」は8／18、8／22、9／25、9／28、10／32、10／36、11／40、11／44、12／48、12／52、14／56、14／60です。何も押していない間やメニュー中に日は進みません。RETURNのRETRYで課題を最初からやり直せます。失敗画面ではSPACEで再挑戦します。全12課題は開始時のSTAGE画面で選べます。
 
 ## ゲーム画面
 
-![18区画から種をまく場所を選ぶ](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/orchard-days/gameplay-1.png)
+![18区画から種をまく場所を選ぶ](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/orchard-days/gameplay-1.png)
 
 18区画から種をまく場所を選ぶ。
 
-![作物の成長と水やりを計画する](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/orchard-days/gameplay-2.png)
+![作物の成長と水やりを計画する](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/orchard-days/gameplay-2.png)
 
 作物の成長と水やりを計画する。
 
-![豆とベリーを収穫して所持金目標へ近づく](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/orchard-days/gameplay-3.png)
+![豆とベリーを収穫して所持金目標へ近づく](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/orchard-days/gameplay-3.png)
 
 豆とベリーを収穫して所持金目標へ近づく。
 

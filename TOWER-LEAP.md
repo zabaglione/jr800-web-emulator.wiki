@@ -4,7 +4,7 @@
 
 [遊ぶ](https://zabaglione.github.io/jr800-web-emulator/?program=tower-leap) · [ビルド可能なソース](https://github.com/zabaglione/jr800-web-emulator/tree/main/games/tower-leap)
 
-![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/tower-leap/title.png)
+![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/tower-leap/title.png)
 
 足場を跳び移って12階の頂上を目指す、全12コースの縦スクロールアクションです。
 
@@ -12,23 +12,23 @@
 
 左右で移動し、足場に立っているときにSPACEを押すとジャンプします。SPACEを離してから左右を押せば、空中で着地点を調整できます。空中でも左右へ動けますが、空中での再ジャンプはできません。SPACEを押し続けても着地後に自動では跳びません。次のジャンプには一度キーを離してください。
 
-上から足場へ着地すると止まります。足場は下から通り抜けられます。高く登ると画面が上へ移り、画面下へ落ちるとLIFEを1失います。左右端には足場がないので、地上から歩き落ちても失敗です。
+上から足場へ着地すると止まります。足場は下から通り抜けられます。高く登ると画面が上へ移り、画面下へ落ちるとLIVESを1失います。左右端には足場がないので、地上から歩き落ちても失敗です。
 
-FLOORは到達した最高階、SAVEは落下時に戻る階です。太い足場の5階と9階が中間地点で、一度着地すればそこから再開できます。12階へ着地するとクリアです。LIFE3で始まり、すべて失うと失敗します。
+FLOORは到達した最高階、SAVEは落下時に戻る階です。太い足場の5階と9階が中間地点で、一度着地すればそこから再開できます。12階へ着地するとクリアです。LIVES3で始まり、すべて失うと失敗します。
 
-RETURNのメニューでは動きが止まります。CHECKPOINTはLIFEを1使って中間地点へ戻ります。RESETとRETRYはそのコースの1階からLIFE3で再挑戦します。開始時のSTAGE画面で12コースを選べます。
+RETURNのメニューでは動きが止まります。CHECKPOINTはLIVESを1使って中間地点へ戻ります。RESETとRETRYはそのコースの1階からLIVES3で再挑戦します。開始時のSTAGE画面で12コースを選べます。
 
 ## ゲーム画面
 
-![足場を見上げて最初のジャンプを準備](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/tower-leap/gameplay-1.png)
+![足場を見上げて最初のジャンプを準備](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/tower-leap/gameplay-1.png)
 
 足場を見上げて最初のジャンプを準備。
 
-![中間地点から次の足場へ跳ぶ](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/tower-leap/gameplay-2.png)
+![中間地点から次の足場へ跳ぶ](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/tower-leap/gameplay-2.png)
 
 中間地点から次の足場へ跳ぶ。
 
-![頂上へ向けて高い階を登る](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/tower-leap/gameplay-3.png)
+![頂上へ向けて高い階を登る](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/tower-leap/gameplay-3.png)
 
 頂上へ向けて高い階を登る。
 

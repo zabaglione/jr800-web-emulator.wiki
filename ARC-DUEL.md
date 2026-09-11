@@ -4,27 +4,27 @@
 
 [遊ぶ](https://zabaglione.github.io/jr800-web-emulator/?program=arc-duel) · [ビルド可能なソース](https://github.com/zabaglione/jr800-web-emulator/tree/main/games/arc-duel)
 
-![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/arc-duel/title.png)
+![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/arc-duel/title.png)
 
 風を読み、地形を削りながらCPUの砲台と戦う弾道対戦です。6種類の地形と3段階の難易度があります。
 
 ## 遊び方
 
-Aは角度（15〜75度）、Pは威力（2〜9）、Wは風です。正の風は右向き、負の風は左向きです。爆風は近い砲台に最大40のダメージを与え、自分にも当たります。HPを0にするとラウンド勝利。2勝先取で対戦クリアです。次のラウンドでは地形が変わります。CPU AIM中もメニューを開けます。
+Aは角度（15〜75度）、Pは威力（2〜9）、Wは風です。>の風は右向き、<の風は左向き、-は無風です。CPUは相手のHP、ROUNDは自分とCPUの勝数、LANDは地形番号です。爆風は近い砲台に最大40のダメージを与え、自分にも当たります。HPを0にするとラウンド勝利。2勝先取で対戦クリアです。次のラウンドでは地形が変わります。CPU AIM中もメニューを開けます。
 
 上下で角度、左右で威力を調整し、SPACEで発射します。ラウンド終了後もSPACEで続行。RETURNの **NEXT TERRAIN** は次の地形で対戦を最初からやり直し、**TOGGLE HELP** は案内を切り替えます。
 
 ## ゲーム画面
 
-![風・角度・威力を決める](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/arc-duel/gameplay-1.png)
+![風・角度・威力を決める](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/arc-duel/gameplay-1.png)
 
 風・角度・威力を決める。
 
-![放物線を描く砲弾](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/arc-duel/gameplay-2.png)
+![放物線を描く砲弾](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/arc-duel/gameplay-2.png)
 
 放物線を描く砲弾。
 
-![爆発で変形した地形での対戦](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/arc-duel/gameplay-3.png)
+![爆発で変形した地形での対戦](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/arc-duel/gameplay-3.png)
 
 爆発で変形した地形での対戦。
 

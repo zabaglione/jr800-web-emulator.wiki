@@ -4,13 +4,13 @@
 
 [遊ぶ](https://zabaglione.github.io/jr800-web-emulator/?program=circuit-deck) · [ビルド可能なソース](https://github.com/zabaglione/jr800-web-emulator/tree/main/games/circuit-deck)
 
-![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/circuit-deck/title.png)
+![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/circuit-deck/title.png)
 
 手札3枚とエナジー3を使う、9戦制のカードバトルです。最終戦にはボスが待っています。
 
 ## 遊び方
 
-カードのCOSTが残りエナジー以下なら使用できます。使ったカードは捨て札へ移り、ターン終了時に残りの手札も捨てて3枚引き直します。山札が尽きると捨て札をシャッフルします。敵のNEXT表示は次の行動です。8回の勝利報酬では3枚から1枚を選んでデッキへ追加し、HPを12回復します（上限40）。難易度1〜3を選べます。
+カードのCOSTが残りエナジー以下なら使用できます。使ったカードは捨て札へ移り、ターン終了時に残りの手札も捨てて3枚引き直します。山札が尽きると捨て札をシャッフルします。ENが残りエナジー、HPが自分の体力、ARMが自分の防御です。ENEMYは敵のHP、ARMORは敵の防御、NEXTとINTENTは次の敵行動とその量です。8回の勝利報酬では3枚から1枚を選んでデッキへ追加し、HPを12回復します（上限40）。難易度1〜3を選べます。
 
 左右または上下で手札を選び、SPACEで使用します。RETURNの **END TURN** でターンを終え、**TOGGLE HELP** で案内を切り替えます。報酬画面でも方向キーとSPACEでカードを選びます。
 
@@ -33,15 +33,15 @@
 
 ## ゲーム画面
 
-![手札・エナジー・敵の予告](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/circuit-deck/gameplay-1.png)
+![手札・エナジー・敵の予告](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/circuit-deck/gameplay-1.png)
 
 手札・エナジー・敵の予告。
 
-![勝利後の3択報酬](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/circuit-deck/gameplay-2.png)
+![勝利後の3択報酬](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/circuit-deck/gameplay-2.png)
 
 勝利後の3択報酬。
 
-![最終戦のボス](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/screenshots/circuit-deck/gameplay-3.png)
+![最終戦のボス](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/26a59d255d4174a3998caf4388d6cc98ce372c9e/docs/games/screenshots/circuit-deck/gameplay-3.png)
 
 最終戦のボス。
 
