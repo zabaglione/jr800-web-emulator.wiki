@@ -4,13 +4,13 @@
 
 [遊ぶ](https://zabaglione.github.io/jr800-web-emulator/?program=dot-claim) · [ビルド可能なソース](https://github.com/zabaglione/jr800-web-emulator/tree/main/games/dot-claim)
 
-![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/e7c00dd8a7ed836d7009e9ed66f971bd079e30fb/docs/games/screenshots/dot-claim/title.png)
+![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/5366b5e8b2210c26f39777e1941845eb84cb36a4/docs/games/screenshots/dot-claim/title.png)
 
 点の間に辺を引き、四角を閉じて陣地を取るCPU対戦です。12個の四角を争い、閉じると続けて手を打てます。
 
 ## 遊び方
 
-方向キーで点の間の辺を選び、SPACEで線を引きます。最後の1辺を引いて四角を閉じると、その四角を獲得し、続けてもう1手打てます。1本の辺で2つの四角を同時に取れることもあります。CPUにも同じ連続手番の規則が適用されます。
+左右キーで同じ段の辺を選び、上下キーで隣の段へ移動します。上下に1段移動すると横線と縦線が切り替わります。左右の端では止まり、上下で往復しても選択位置は横にずれません。SPACEで選んだ辺に線を引きます。最後の1辺を引いて四角を閉じると、その四角を獲得し、続けてもう1手打てます。1本の辺で2つの四角を同時に取れることもあります。CPUにも同じ連続手番の規則が適用されます。CPUが引いた線と、その手で獲得した四角は約1秒間、3回点滅します。連続手番でも1手ずつ点滅してから次へ進み、終わるとプレイヤーの選択カーソルが戻ります。左下のYOU／CPUで現在の手番も確認できます。点滅中は線の選択・決定が止まりますが、RETURNのメニューは開けます。
 
 白い四角が自分、黒い四角がCPUの陣地です。左右のYOUが自分、CPUが相手の得点、LEFTが未獲得の四角数です。12個をすべて取った時点で、多い側が勝利です。6対6なら引き分けで、画面はCLEARとなります。
 
@@ -18,15 +18,15 @@ CPUの難易度1は空いている辺を順に選び、2はすぐ閉じられる
 
 ## ゲーム画面
 
-![点と辺を選んで始める対局](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/e7c00dd8a7ed836d7009e9ed66f971bd079e30fb/docs/games/screenshots/dot-claim/gameplay-1.png)
+![点と辺を選んで始める対局](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/5366b5e8b2210c26f39777e1941845eb84cb36a4/docs/games/screenshots/dot-claim/gameplay-1.png)
 
 点と辺を選んで始める対局。
 
-![連続して四角を取り自分の陣地を広げる](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/e7c00dd8a7ed836d7009e9ed66f971bd079e30fb/docs/games/screenshots/dot-claim/gameplay-2.png)
+![連続して四角を取り自分の陣地を広げる](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/5366b5e8b2210c26f39777e1941845eb84cb36a4/docs/games/screenshots/dot-claim/gameplay-2.png)
 
 連続して四角を取り自分の陣地を広げる。
 
-![12個の四角を分け合った対局結果](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/e7c00dd8a7ed836d7009e9ed66f971bd079e30fb/docs/games/screenshots/dot-claim/gameplay-3.png)
+![12個の四角を分け合った対局結果](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/5366b5e8b2210c26f39777e1941845eb84cb36a4/docs/games/screenshots/dot-claim/gameplay-3.png)
 
 12個の四角を分け合った対局結果。
 
