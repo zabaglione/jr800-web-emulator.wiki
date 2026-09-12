@@ -4,7 +4,7 @@
 
 [遊ぶ](https://zabaglione.github.io/jr800-web-emulator/?program=push-luck) · [ビルド可能なソース](https://github.com/zabaglione/jr800-web-emulator/tree/main/games/push-luck)
 
-![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/e7c00dd8a7ed836d7009e9ed66f971bd079e30fb/docs/games/screenshots/push-luck/title.png)
+![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/titles/push-luck.png)
 
 得点を確定するか、もう一度振るか。1が出ると手番の得点を失う、CPU対戦のリスク判断ゲームです。
 

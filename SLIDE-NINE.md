@@ -4,7 +4,7 @@
 
 [遊ぶ](https://zabaglione.github.io/jr800-web-emulator/?program=slide-nine) · [ビルド可能なソース](https://github.com/zabaglione/jr800-web-emulator/tree/main/games/slide-nine)
 
-![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/e7c00dd8a7ed836d7009e9ed66f971bd079e30fb/docs/games/screenshots/slide-nine/title.png)
+![タイトル画面](https://raw.githubusercontent.com/zabaglione/jr800-web-emulator/main/docs/games/titles/slide-nine.png)
 
 空きマスを動かして1〜8を並べる、全40面のスライドパズルです。通常クリアの最短手数が31手の盤面まで収録しています。
 
